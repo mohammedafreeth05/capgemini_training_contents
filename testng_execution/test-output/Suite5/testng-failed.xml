@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite5]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="demo_Test5(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="practise.cross_browser_exec">
+        <methods>
+          <include name="afterclass"/>
+          <include name="beforesuite"/>
+          <include name="beforeclass"/>
+          <include name="aftersuite"/>
+          <include name="beforetest"/>
+          <include name="aftertest"/>
+        </methods>
+      </class> <!-- practise.cross_browser_exec -->
+    </classes>
+  </test> <!-- demo_Test5(failed) -->
+</suite> <!-- Failed suite [Suite5] -->

@@ -1,0 +1,7 @@
+<WebElement>
+	<LoginPage>
+		<Usernamefield>name:username</Usernamefield>
+		<Passwordfield>name:password</Passwordfield>
+		<loginbtn>cssSelector:[type='submit']</loginbtn>
+	</LoginPage>
+</WebElement>

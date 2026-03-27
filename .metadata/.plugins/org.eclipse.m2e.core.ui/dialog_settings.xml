@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="A:\capgemini_selenium_training\handling_synchronization"/>
+			<item value="A:\capgemini_selenium_training\TestNG\src\test\java\testing\depends_on_test.java"/>
+			<item value="A:\capgemini_selenium_training\introgation_api"/>
+			<item value="A:\capgemini_selenium_training\Navigation_api"/>
+			<item value="A:\capgemini_selenium_training\selenium"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.capgemini_training"/>
+			<item value="capgemini_training"/>
+			<item value="doamin.capgemini.seleniumuiframework"/>
+			<item value="capgemini_trainig"/>
+			<item value="com.paniamalar"/>
+			<item value="com.panimalar_engineering_capegemini_training"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="selenium_grid"/>
+			<item value="testng_execution"/>
+			<item value="testing_orangehrm_app"/>
+			<item value="selenium.uiframework.orangehrm"/>
+			<item value="testing_orangehrm"/>
+			<item value="TestNG"/>
+			<item value="javascript_executor"/>
+			<item value="selenium_wait"/>
+			<item value="handling_synchronization"/>
+			<item value="popups"/>
+			<item value="select_class"/>
+			<item value="introgation_api"/>
+			<item value="Web_elemnt_api"/>
+			<item value="Navigation_api"/>
+			<item value="selenium"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="demo_Suite">
+  <test thread-count="5" name="demo_sample_test">
+    <classes>
+      <class name="assertion.practise"/>
+      <class name="assertion.demohardassert"/>
+      <class name="assertion.soft_assert"/>
+    </classes>
+  </test> <!-- demo_sample_test -->
+</suite> <!-- demo_Suite -->

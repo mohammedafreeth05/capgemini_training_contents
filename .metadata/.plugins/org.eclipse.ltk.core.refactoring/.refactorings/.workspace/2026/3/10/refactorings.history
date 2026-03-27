@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;selenium_wait&apos;" deleteContents="false" description="Delete resource &apos;selenium_wait&apos;" element1="/selenium_wait" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1772775881577"/>
+</session>

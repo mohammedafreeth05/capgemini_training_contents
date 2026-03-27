@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;ObjectRepository_Paagefactory.loginpage&apos; to &apos;loginpage_Pagefactory&apos;&#x0D;&#x0A;- Original project: &apos;testNG_execution&apos;&#x0D;&#x0A;- Original element: &apos;ObjectRepository_Paagefactory.loginpage&apos;&#x0D;&#x0A;- Renamed element: &apos;ObjectRepository_Paagefactory.loginpage_Pagefactory&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;loginpage&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;ObjectRepository_Paagefactory{loginpage.java[loginpage" matchStrategy="1" name="loginpage_Pagefactory" qualified="false" references="true" similarDeclarations="false" stamp="1773479376399" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,36 @@
+package screenshot;
+
+import java.io.File;
+import java.io.IOException;
+
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.io.FileHandler;
+import org.testng.annotations.Test;
+
+import com.orangehrm.selenium_ui.objectrepository.loginpage;
+
+import generic_utility.webdriverutility;
+
+public class learning_screenshot {
+	public WebDriver driver;
+	@Test
+	public void screenshot() throws IOException {
+		driver=new ChromeDriver();
+		webdriverutility wdu=new webdriverutility(driver);
+		loginpage lp=new loginpage(driver);
+		
+		wdu.configmaximizedbrowser();
+		wdu.handlingImplicitTimeout(20);
+		wdu.enterUrl("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+		lp.login("Admin", "admin123");
+		
+		//capture screenshot of 
+		TakesScreenshot ts=(TakesScreenshot)driver;
+		File temp=ts.getScreenshotAs(OutputType.FILE); 
+		File perm=new File("./reports/dashboard.png");
+		FileHandler.copy(temp, perm);
+	}
+}

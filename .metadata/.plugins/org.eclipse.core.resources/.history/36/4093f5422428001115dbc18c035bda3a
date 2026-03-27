@@ -1,0 +1,8 @@
+package screenshot;
+
+import org.testng.annotations.Test;
+
+public class screenshot_using_utility {
+	@Test(invocationCount = 2)
+	
+}
